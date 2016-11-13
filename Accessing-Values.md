@@ -35,7 +35,7 @@ result.args.map{|i| "#{i}!"} # => ["foo!", "bar!", "baz!"]
 
 An option value container is a set of Hash objects that contains option values of a model object.
 
-Every option value container has 3 hashes. Each hash is one of the following types:
+Every option value container has 3 hashes that are different types:
 
 * String
 * Bool
