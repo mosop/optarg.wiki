@@ -1,4 +1,4 @@
-### Value Container
+## Value Container
 
 A value container is an object for storing parsed values. A value container is one of the following types:
 
@@ -9,9 +9,9 @@ A value container is an object for storing parsed values. A value container is o
 * [Parsed Argument Value Array](#parsed_argument_value_array)
 * [Unparsed Argument Value Array](#unparsed_argument_value_array)
 
-#### Argument Value Container
-
 <a name="argument_value_container"></a>
+
+### Argument Value Container
 
 An argument value container is an Array-like object that contains argument values of a model object.
 
@@ -29,9 +29,9 @@ result.args[2] # => "baz"
 result.args.map{|i| "#{i}!"} # => ["foo!", "bar!", "baz!"]
 ```
 
-#### Option Value Container
-
 <a name="option_value_container"></a>
+
+### Option Value Container
 
 An option value container is a set of Hash objects that contains option values of a model object.
 
@@ -72,9 +72,9 @@ result.options[Bool]["-f"] # => true
 result.options[Bool]["--force"] # raises KeyError
 ```
 
-#### Named Argument Value Hash
-
 <a name="named_argument_value_hash"></a>
+
+#### Named Argument Value Hash
 
 A named argument value hash is a Hash object that contains named argument values of a model object.
 
@@ -89,9 +89,9 @@ result = Model.parse(%w(foo bar baz))
 result.named_args # => {"named" => "foo"}
 ```
 
-#### Nameless Argument Value Array
-
 <a name="nameless_argument_value_array"></a>
+
+#### Nameless Argument Value Array
 
 A nameless argument value array is an Array object that contains nameless argument values of a model object.
 
@@ -106,9 +106,9 @@ result = Model.parse(%w(foo bar baz))
 result.nameless_args # => ["bar", "baz"]
 ```
 
-#### Parsed Argument Value Array
-
 <a name="parsed_argument_value_array"></a>
+
+#### Parsed Argument Value Array
 
 A parsed argument value array is an Array object that contains parsed argument values of a model object, regardless of named or nameless.
 
@@ -125,9 +125,9 @@ result.parsed_args # => ["foo", "bar", "baz"]
 
 Parsed argument value arrays are very similar to argument value containers in enumeration functionality. They are different in that an argument value container is an Array-like object and provides value accessors, whereas a parsed argument value array is just an Array object.
 
-#### Unparsed Argument Value Array
-
 <a name="unparsed_argument_value_array"></a>
+
+#### Unparsed Argument Value Array
 
 An unparsed argument value array is an Array object that contains unparsed argument values of a model object.
 
@@ -157,9 +157,9 @@ A value accessor is one of the following types:
 * [String-Array Option Value Accessor](#string-array_option_value_accessor)
 * [Named Argument Value Accessor](#named_argument_value_accessor)
 
-#### String Option Value Accessor
-
 <a name="string_option_value_accessor"></a>
+
+#### String Option Value Accessor
 
 A string option value accessor is a method to get a string option's value.
 
@@ -183,9 +183,9 @@ not_set.options.s # equivalent to not_set.s
 not_set.options.s? # equivalent to not_set.s?
 ```
 
-#### Bool Option Value Accessor
-
 <a name="bool_option_value_accessor"></a>
+
+#### Bool Option Value Accessor
 
 A bool option value accessor is a method to get a bool option's value.
 
@@ -209,9 +209,9 @@ not_set.b? # => false
 not_set.options.b? # equivalent to not_set.b?
 ```
 
-#### String-Array Option Value Accessor
-
 <a name="string-array_option_value_accessor"></a>
+
+#### String-Array Option Value Accessor
 
 A string-array option value accessor is a method to get an string-array option's value.
 
@@ -227,9 +227,9 @@ result.a # => ["foo", "bar", "baz"]
 result.options.a # equivalent to result.a
 ```
 
-#### Named Argument Value Accessor
-
 <a name="named_argument_value_accessor"></a>
+
+#### Named Argument Value Accessor
 
 A named argument value accessor is a method to get a named argument's value.
 
