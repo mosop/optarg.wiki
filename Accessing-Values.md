@@ -58,7 +58,7 @@ result.options[Bool] # => {"-b" => true}
 result.options[Array(String)] # => {"-a" => ["bar", "baz"]}
 ```
 
-##### Key for Multiple Names
+#### Key for Multiple Names
 
 If an option has multiple names, only the first name can be used as a hash key.
 
@@ -74,7 +74,7 @@ result.options[Bool]["--force"] # raises KeyError
 
 <a name="named_argument_value_hash"></a>
 
-#### Named Argument Value Hash
+### Named Argument Value Hash
 
 A named argument value hash is a Hash object that contains named argument values of a model object.
 
@@ -91,7 +91,7 @@ result.named_args # => {"named" => "foo"}
 
 <a name="nameless_argument_value_array"></a>
 
-#### Nameless Argument Value Array
+### Nameless Argument Value Array
 
 A nameless argument value array is an Array object that contains nameless argument values of a model object.
 
@@ -108,7 +108,7 @@ result.nameless_args # => ["bar", "baz"]
 
 <a name="parsed_argument_value_array"></a>
 
-#### Parsed Argument Value Array
+### Parsed Argument Value Array
 
 A parsed argument value array is an Array object that contains parsed argument values of a model object, regardless of named or nameless.
 
@@ -127,7 +127,7 @@ Parsed argument value arrays are very similar to argument value containers in en
 
 <a name="unparsed_argument_value_array"></a>
 
-#### Unparsed Argument Value Array
+### Unparsed Argument Value Array
 
 An unparsed argument value array is an Array object that contains unparsed argument values of a model object.
 
@@ -142,7 +142,7 @@ result = Model.parse(%w(foo bar baz))
 result.unparsed_args # => ["bar", "baz"]
 ```
 
-### Value Accessor
+## Value Accessor
 
 A value accessor is a method to get a named value. A named value is a value of either an option or a named argument.
 
@@ -159,7 +159,7 @@ A value accessor is one of the following types:
 
 <a name="string_option_value_accessor"></a>
 
-#### String Option Value Accessor
+### String Option Value Accessor
 
 A string option value accessor is a method to get a string option's value.
 
@@ -185,7 +185,7 @@ not_set.options.s? # equivalent to not_set.s?
 
 <a name="bool_option_value_accessor"></a>
 
-#### Bool Option Value Accessor
+### Bool Option Value Accessor
 
 A bool option value accessor is a method to get a bool option's value.
 
@@ -211,7 +211,7 @@ not_set.options.b? # equivalent to not_set.b?
 
 <a name="string-array_option_value_accessor"></a>
 
-#### String-Array Option Value Accessor
+### String-Array Option Value Accessor
 
 A string-array option value accessor is a method to get an string-array option's value.
 
@@ -229,7 +229,7 @@ result.options.a # equivalent to result.a
 
 <a name="named_argument_value_accessor"></a>
 
-#### Named Argument Value Accessor
+### Named Argument Value Accessor
 
 A named argument value accessor is a method to get a named argument's value.
 
@@ -250,7 +250,7 @@ result.args.arg1 # equivalent to result.arg1
 result.args.arg2 # equivalent to result.arg2
 ```
 
-#### Avoiding Overriding Methods
+### Avoiding Overriding Methods
 
 If an accessor's name is used for any methods that are already defined, the accessor won't be defined and the predefined method won't be overridden.
 
