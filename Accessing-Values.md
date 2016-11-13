@@ -254,7 +254,7 @@ result.args.arg2 # equivalent to result.arg2
 
 If an accessor's name is used for any methods that are already defined, the accessor won't be defined and the predefined method won't be overridden.
 
-For model objects (`Optarg::Model`), all the methods of its ancestor classes (`Reference` and `Object`) and the following methods are not overridden:
+For a model object (`Optarg::Model`), all the methods of its ancestor classes (`Reference` and `Object`) and the following methods are not overridden:
 
 * args
 * named_args
@@ -265,7 +265,7 @@ For model objects (`Optarg::Model`), all the methods of its ancestor classes (`R
 * parser
 * unparsed_args
 
-For option value container objects (`Optarg::OptionValueContainer`) and argument value container objects (`Optarg::ArgumentValueContainer`), all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
+For an option value container object (`Optarg::OptionValueContainer`) and an argument value container object (`Optarg::ArgumentValueContainer`), all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
 
 ```crystal
 class Model < Optarg::Model
