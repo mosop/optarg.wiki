@@ -2,32 +2,12 @@
 
 A value container is an object for storing parsed values. A value container is one of the following types:
 
-* [Argument Value Container](#argument_value_container)
 * [Option Value Container](#option_value_container)
+* [Argument Value Container](#argument_value_container)
 * [Named Argument Value Hash](#named_argument_value_hash)
 * [Nameless Argument Value Array](#nameless_argument_value_array)
 * [Parsed Argument Value Array](#parsed_argument_value_array)
 * [Unparsed Argument Value Array](#unparsed_argument_value_array)
-
-<a name="argument_value_container"></a>
-
-### Argument Value Container
-
-An argument value container is an Array-like object that contains argument values of a model object.
-
-To access argument value containers, use the `Optarg::Model#args` method.
-
-```crystal
-class Model < Optarg::Model
-end
-
-result = Model.parse(%w(foo bar baz))
-result.args.size # => 3
-result.args[0] # => "foo"
-result.args[1] # => "bar"
-result.args[2] # => "baz"
-result.args.map{|i| "#{i}!"} # => ["foo!", "bar!", "baz!"]
-```
 
 <a name="option_value_container"></a>
 
@@ -70,6 +50,26 @@ end
 result = Model.parse(%w(--force))
 result.options[Bool]["-f"] # => true
 result.options[Bool]["--force"] # raises KeyError
+```
+
+<a name="argument_value_container"></a>
+
+### Argument Value Container
+
+An argument value container is an Array-like object that contains argument values of a model object.
+
+To access argument value containers, use the `Optarg::Model#args` method.
+
+```crystal
+class Model < Optarg::Model
+end
+
+result = Model.parse(%w(foo bar baz))
+result.args.size # => 3
+result.args[0] # => "foo"
+result.args[1] # => "bar"
+result.args[2] # => "baz"
+result.args.map{|i| "#{i}!"} # => ["foo!", "bar!", "baz!"]
 ```
 
 <a name="named_argument_value_hash"></a>
@@ -265,7 +265,7 @@ For model objects (`Optarg::Model`), all the methods of its ancestor classes (`R
 * parser
 * unparsed_args
 
-For argument value container objects (`Optarg::ArgumentValueContainer`) and option value container objects (`Optarg::OptionValueContainer`), all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
+For option value container objects (`Optarg::OptionValueContainer`) and argument value container objects (`Optarg::ArgumentValueContainer`), all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
 
 ```crystal
 class Model < Optarg::Model
