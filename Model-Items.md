@@ -21,13 +21,25 @@ An option is one of the following types:
 * boolean
 * array of string
 
+<a name="argument"></a>
+
 ## Argument
 
 An argument is a single word and not starting with a minus (`-`) sign.
 
+An argument is one of the following types:
+
+* string
+
+Note: Currently, optarg supports only strings.
+
+<a name="handler"></a>
+
 ## Handler
 
 A handler is a specical command-line option. It is a single word and starting with a minus (`-`) sign.
+
+<a name="terminator"></a>
 
 ## Terminator
 
