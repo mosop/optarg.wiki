@@ -7,7 +7,7 @@ class Model < Optarg::Model
 end
 ```
 
-To define options, call the API methods inside model classes.
+To define options, call the API methods inside model classes:
 
 ```crystal
 class Model < Optarg::Model
@@ -15,7 +15,7 @@ class Model < Optarg::Model
 end
 ```
 
-To parse a command line, call `Optarg::Model.parse`.
+To parse a command line, call `Optarg::Model.parse`:
 
 ```crystal
 class Model < Optarg::Model
@@ -25,7 +25,7 @@ end
 result = Model.parse(%w(-s hello))
 ```
 
-To access parsed values, use value accessors or value containers.
+To access parsed values, use value accessors or value containers:
 
 ```crystal
 class Model < Optarg::Model
