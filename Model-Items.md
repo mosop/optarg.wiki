@@ -17,9 +17,9 @@ An option is a single word or a set of two words. The first word of an option is
 
 An option is one of the following types:
 
-* string
-* boolean
-* array of string
+* String
+* Bool
+* Array(String)
 
 <a name="argument"></a>
 
@@ -29,7 +29,7 @@ An argument is a single word and not starting with a minus (`-`) sign.
 
 An argument is one of the following types:
 
-* string
+* String
 
 Note: Currently, optarg supports only strings.
 
