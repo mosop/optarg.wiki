@@ -1,6 +1,6 @@
 Welcome to the optarg wiki!
 
 * [[Basics]]
-* [[Defining Options]]
+* [[Modeling Options]]
 * [[Accessing Values]]
 * [[Validation]]
