@@ -3,7 +3,7 @@
 ## Inclusion
 
 ```crystal
-class Trip
+class Trip < Optarg::Model
   arg "somewhere_warm", any_of: %w(tahiti okinawa hawaii)
 end
 
