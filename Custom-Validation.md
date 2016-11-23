@@ -15,7 +15,7 @@ class Face < Optarg::Model
   end
 end
 
-Face.parse %w() # => raises "That's not a smile."
+Face.parse %w(:P) # => raises "That's not a smile."
 ```
 
 A callbacks are called with a parser object. A parser object provides the API methods for accessing parsed values.
