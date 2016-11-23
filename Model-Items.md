@@ -37,10 +37,10 @@ Note: Currently, optarg supports only strings.
 
 ## Handler
 
-A handler is a specical command-line option. It is a single word and starting with a minus (`-`) sign.
+A handler is a specical command-line option for invoking a code block. It is a single word and starting with a minus (`-`) sign.
 
 <a name="terminator"></a>
 
 ## Terminator
 
-A terminator is a special command-line option. It is a single word and starting with any characters.
+A terminator is a special command-line option for terminating a parser process. It is a single word and starting with any characters.
