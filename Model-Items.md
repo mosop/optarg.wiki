@@ -4,10 +4,10 @@ To model your command-line options and arguments, define model items using the A
 
 A model item is one of the following:
 
-* [option](#option)
-* [argument](#argument)
-* [handler](#handler)
-* [terminator](#terminator)
+* [Option](#option)
+* [Argument](#argument)
+* [Handler](#handler)
+* [Terminator](#terminator)
 
 <a name="option"></a>
 
