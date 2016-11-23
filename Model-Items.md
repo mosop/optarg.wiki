@@ -1,8 +1,6 @@
 [WIP]
 
-To model your command-line options and arguments, define model items using the API methods in a model class.
-
-A model item is one of the following:
+A model has model items. A model item is one of the following:
 
 * [Option](#option)
 * [Argument](#argument)
