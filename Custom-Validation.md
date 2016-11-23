@@ -18,7 +18,7 @@ end
 Face.parse %w(:P) # => raises "That's not a smile."
 ```
 
-A callbacks are called with a parser object, a Parser instance. The object provides the following methods for accessing parsed values:
+A callback is called with a parser object, a Parser instance. The object provides the following methods for accessing parsed values:
 
 * #options - returns an option value container
 * #args - returns an argument value container
