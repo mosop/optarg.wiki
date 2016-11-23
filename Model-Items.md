@@ -13,7 +13,7 @@ A model item is one of the following:
 
 ## Option
 
-An option is a single word or a set of multiple words. The first word of an option is starting with a minus (`-`) sign.
+An option is a single word or a set of two words. The first word of an option is starting with a minus (`-`) sign.
 
 An option is one of the following types:
 
