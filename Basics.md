@@ -9,3 +9,21 @@ class Model < Optarg::Model
 end
 ```
 
+To define options, call the API methods inside a class extending `Optarg::Model`.
+
+```crystal
+class Model < Optarg::Model
+  string "-s"
+end
+```
+
+To parse a command line, call `Optarg::Model.parse`.
+
+```crystal
+class Model < Optarg::Model
+  string "-s"
+end
+```
+
+result = Model.parse(%w(-s hello))
+
