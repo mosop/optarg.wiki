@@ -265,7 +265,7 @@ not_set.args.arg? # equivalent to not_set.arg?
 
 If an accessor's name is used for any methods that are already defined, the accessor won't be defined and the predefined method won't be overridden.
 
-For a model object (`Optarg::Model`), all the methods of its ancestor classes (`Reference` and `Object`) and the following methods are not overridden:
+For a model objects (`Optarg::Model`), all the methods of its ancestor classes (`Reference` and `Object`) and the following methods are not overridden:
 
 * args
 * named_args
@@ -276,7 +276,7 @@ For a model object (`Optarg::Model`), all the methods of its ancestor classes (`
 * parser
 * unparsed_args
 
-For an option value container object and an argument value container object, all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
+For option value container objects and argument value container objects, all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
 
 ```crystal
 class Model < Optarg::Model
