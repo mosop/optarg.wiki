@@ -34,5 +34,5 @@ end
 
 result = Model.parse(%w(-s hello))
 result.s # => hello
-result.options[String]["-s"] # => hellp 
+result.options[String]["-s"] # => hello 
 ```
