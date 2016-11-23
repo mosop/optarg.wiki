@@ -49,7 +49,7 @@ end
 
 result = Model.parse(%w(--force))
 result.options[Bool]["-f"] # => true
-result.options[Bool]["--force"] # raises KeyError
+result.options[Bool]["--force"] # raises a KeyError
 ```
 
 <a name="argument_value_container"></a>
@@ -177,7 +177,7 @@ result.s # => "value"
 result.options.s # equivalent to result.s
 
 not_set = Model.parse(%w())
-not_set.s # raises KeyError
+not_set.s # raises a KeyError
 not_set.s? # => nil
 not_set.options.s # equivalent to not_set.s
 not_set.options.s? # equivalent to not_set.s?
@@ -239,15 +239,18 @@ Named argument value accessors are defined in model objects and argument value c
 
 ```crystal
 class Model < Optarg::Model
-  arg "arg1"
-  arg "arg2"
+  arg "arg"
 end
 
-result = Model.parse(%w(foo bar))
-result.arg1 # => "foo"
-result.arg2 # => "bar"
-result.args.arg1 # equivalent to result.arg1
-result.args.arg2 # equivalent to result.arg2
+result = Model.parse(%w(foo))
+result.arg # => "foo"
+result.args.arg # equivalent to result.arg
+
+not_set = Model.parse(%w())
+not_set.arg # => raises a KeyError
+not_set.arg? # => nil
+not_set.args.arg # equivalent to not_set.arg
+not_set.args.arg? # equivalent to not_set.arg?
 ```
 
 ### Avoiding Overriding Methods
@@ -265,7 +268,7 @@ For a model object (`Optarg::Model`), all the methods of its ancestor classes (`
 * parser
 * unparsed_args
 
-For an option value container object (`Optarg::OptionValueContainer`) and an argument value container object (`Optarg::ArgumentValueContainer`), all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
+For an option value container object and an argument value container object, all the methods of their ancestor classes (`Reference` and `Object`) are not overridden.
 
 ```crystal
 class Model < Optarg::Model
