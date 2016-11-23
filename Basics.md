@@ -7,7 +7,7 @@ class Model < Optarg::Model
 end
 ```
 
-To define options, call the API methods inside a class extending `Optarg::Model`.
+To define options, call the API methods inside a model class.
 
 ```crystal
 class Model < Optarg::Model
