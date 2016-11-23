@@ -127,6 +127,8 @@ result = Model.parse(%w(foo bar baz))
 result.parsed_args # => ["foo", "bar", "baz"]
 ```
 
+#### Parsed Argument Array and Argument Value Container
+
 Parsed argument value arrays are very similar to argument value containers in enumeration functionality. They are different in that an argument value container is an Array-like object and provides value accessors, whereas a parsed argument value array is just an Array object.
 
 <a name="unparsed_argument_value_array"></a>
