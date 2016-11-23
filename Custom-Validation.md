@@ -23,5 +23,5 @@ A callback is called with a parser object, a Parser instance. The object provide
 * `#options` - returns an option value container.
 * `#args` - returns an argument value container.
 
-If a value is invalid, call `Parser#invalidate!` with a message. The method raises an `Optarg::CustomValidationError` exception.
+If a value is invalid, call `Parser#invalidate!` with a message. The method raises an `Optarg::ValidationError` exception.
 
