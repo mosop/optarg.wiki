@@ -1,0 +1,34 @@
+[WIP]
+
+To model your command-line options and arguments, define model items using the API methods in a model class.
+
+A model item is one of the following:
+
+* [option](#option)
+* [argument](#argument)
+* [handler](#handler)
+* [terminator](#terminator)
+
+<a name="option"></a>
+
+## Option
+
+An option is a single word or a set of multiple words. The first word of an option is starting with a minus (`-`) sign.
+
+An option is one of the following types:
+
+* string
+* boolean
+* array of string
+
+## Argument
+
+An argument is a single word and not starting with a minus (`-`) sign.
+
+## Handler
+
+A handler is a specical command-line option. It is a single word and starting with a minus (`-`) sign.
+
+## Terminator
+
+A terminator is a special command-line option. It is a single word and starting with any characters.
