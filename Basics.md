@@ -23,7 +23,18 @@ To parse a command line, call `Optarg::Model.parse`.
 class Model < Optarg::Model
   string "-s"
 end
-```
 
 result = Model.parse(%w(-s hello))
+```
 
+To access parsed values, use value accessors or value containers.
+
+```crystal
+class Model < Optarg::Model
+  string "-s"
+end
+
+result = Model.parse(%w(-s hello))
+result.s # => hello
+result.options[String]["-s"] # => hellp 
+```
