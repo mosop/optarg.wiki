@@ -4,5 +4,5 @@ Welcome to the optarg wiki!
 * [[Model Items]]
 * [[Defining Model Items]]
 * [[Accessing Values]]
-* [[Built-in Validations]]
+* [[Builtin Validations]]
 * [[Custom Validation]]
