@@ -1,0 +1,24 @@
+[WIP]
+
+You can validate parsed values in your own way by setting callbacks.
+
+A callback is a Proc object that is called after a parser process ends. optarg implements its callback features by the Crystal Callback library. For more information about callbacks, see [README](https://github.com/mosop/callback).
+
+To set callbacks, use the `Parser.on_validate` method.
+
+```crystal
+class Face < Optarg::Model
+  arg "smiley"
+
+  Parser.on_validate do |parser|
+    parser.invalidate! "That's not a smile." if parser.args.smiley != ":)"
+  end
+end
+
+Face.parse %w() # => raises "That's not a smile."
+```
+
+A callbacks are called with a parser object. A parser object provides the API methods for accessing parsed values.
+
+If a value is invalid, call Parser#invalidate! with a message. The method raises an Optarg::CustomValidationError exception.
+
