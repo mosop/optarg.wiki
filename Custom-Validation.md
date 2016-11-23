@@ -7,7 +7,7 @@ A callback is a Proc object that is called after a parser process ends. optarg i
 To set callbacks, use the `#on_validate` method of the `Optarg::Parser` class that is automatically defined inside a model class.
 
 ```crystal
-class Face < Optarg::Model
+class Hello < Optarg::Model
   arg "smiley"
 
   Parser.on_validate do |parser|
@@ -15,7 +15,7 @@ class Face < Optarg::Model
   end
 end
 
-Face.parse %w(:P) # => raises "That's not a smile."
+Hello.parse %w(:P) # => raises "That's not a smile."
 ```
 
 A callback is called with a parser object, a Parser instance. The object provides the following methods for accessing parsed values:
