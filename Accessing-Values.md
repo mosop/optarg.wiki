@@ -156,7 +156,7 @@ A value accessor is a method to get a named value. A named value is a value of e
 
 Value accessors are automatically defined in model objects and value containers.
 
-A name of a value accessor is determined by a name of an option or argument. Any leading dash signs (`-`) are eliminated and other dashes are converted to underscore letters (`_`). For example, `--option-name` is converted to `option_name`.
+A name of a value accessor is determined by a name of an option or argument. Any leading minus signs (`-`) are eliminated and other minus signs are converted to underscore letters (`_`). For example, `--option-name` is converted to `option_name`.
 
 A value accessor is one of the following types:
 
