@@ -11,7 +11,7 @@ A model has model items. A model item is one of the following:
 
 ## Option
 
-An option is a single argument or a set of two arguments in a command line. The first argument of an option is starting with a minus (`-`) sign.
+An option is a single word or a set of two words in a command line. The first word of an option is starting with a minus (`-`) sign.
 
 An option is one of the following types:
 
@@ -23,7 +23,7 @@ An option is one of the following types:
 
 ## Argument
 
-An argument is a single argument in a command line and not starting with a minus (`-`) sign.
+An argument is a single word in a command line and not starting with a minus (`-`) sign.
 
 An argument is one of the following types:
 
@@ -35,10 +35,10 @@ Note: Currently, optarg supports only strings.
 
 ## Handler
 
-A handler is a special command-line argument for invoking a code block. It is a single argument and starting with a minus (`-`) sign.
+A handler is a special option for invoking a code block. It is a single word and starting with a minus (`-`) sign.
 
 <a name="terminator"></a>
 
 ## Terminator
 
-A terminator is a special command-line argument for terminating a parser process. It is a single argument and starting with any character.
+A terminator is a special argument for terminating a parser process. It is a single word with any characters.
