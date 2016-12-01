@@ -1,5 +1,3 @@
-[WIP]
-
 ## Inclusion
 
 ```crystal
@@ -9,3 +7,11 @@ end
 
 Trip.parse(%w(gotland)) # => raises an error
 ```
+
+## Minimum Length of Array
+
+[WIP]
+
+## Required
+
+[WIP]
