@@ -1,5 +1,3 @@
-[WIP]
-
 You can validate parsed values in your own way by setting callbacks.
 
 A callback is a Proc object that is called after a parser process ends. optarg implements its callback features by the Crystal Callback library. For more information about the library, see [README](https://github.com/mosop/callback).
