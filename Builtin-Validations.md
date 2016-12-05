@@ -34,7 +34,15 @@ EuropeanWallet.parse %w(€10 $50 €100) # => raises an error
 
 ## Minimum Length of Array (min)
 
-[WIP]
+Tests if the count of a parsed array is equal to or greater than the specified number.
+
+```crystal
+class TeamOfCanoePolo < Optarg::Model
+  arg_array "member", min: 5
+end
+
+TeamOfCanoePolo %w(freddie brian roger john) # => raises an error
+```
 
 ## Existence (required)
 
