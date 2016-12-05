@@ -8,11 +8,11 @@ Can be applied to:
 * String Argument
 
 ```crystal
-class Trip < Optarg::Model
-  arg "somewhere_warm", any_of: %w(tahiti okinawa hawaii)
+class SomewhereWarm < Optarg::Model
+  arg "island", any_of: %w(tahiti okinawa hawaii)
 end
 
-Trip.parse %w(gotland) # => raises an error
+SomewhereWarm.parse %w(gotland) # => raises an error
 ```
 
 ## Element Inclusion (any_item_of)
@@ -36,6 +36,9 @@ EuropeanWallet.parse %w(€10 $50 €100) # => raises an error
 
 Tests if the count of a parsed array is equal to or greater than the specified number.
 
+* String Array Option
+* String Array Argument
+
 ```crystal
 class TeamOfCanoePolo < Optarg::Model
   arg_array "member", min: 5
@@ -46,4 +49,11 @@ TeamOfCanoePolo.parse %w(freddie brian roger john) # => raises an error
 
 ## Existence (required)
 
-[WIP]
+Tests if a value is set.
+
+* String Option
+* String Argument
+
+```crystal
+# WIP
+```
