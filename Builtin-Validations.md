@@ -41,7 +41,7 @@ class TeamOfCanoePolo < Optarg::Model
   arg_array "member", min: 5
 end
 
-TeamOfCanoePolo %w(freddie brian roger john) # => raises an error
+TeamOfCanoePolo.parse %w(freddie brian roger john) # => raises an error
 ```
 
 ## Existence (required)
