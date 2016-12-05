@@ -1,4 +1,4 @@
-## Inclusion
+## Inclusion (any_of)
 
 Tests if a parsed value is any of the specified values.
 
@@ -15,7 +15,7 @@ end
 Trip.parse %w(gotland) # => raises an error
 ```
 
-## Element Inclusion
+## Element Inclusion (any_item_of)
 
 Tests if a parsed element value of array is any of the specified values.
 
@@ -32,10 +32,10 @@ end
 EuropeanWallet.parse %w(€10 $50 €100) # => raises an error
 ```
 
-## Minimum Length of Array
+## Minimum Length of Array (min)
 
 [WIP]
 
-## Existence
+## Existence (required)
 
 [WIP]
