@@ -36,6 +36,6 @@ EuropeanWallet.parse %w(€10 $50 €100) # => raises an error
 
 [WIP]
 
-## Required
+## Existence
 
 [WIP]
