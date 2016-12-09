@@ -7,4 +7,3 @@ Welcome to the optarg wiki!
 * [[Accessing Values]]
 * [[Builtin Validations]]
 * [[Custom Validation]]
-* [[Shell Completion]]
