@@ -36,6 +36,8 @@ EuropeanWallet.parse %w(€10 $50 €100) # => raises an error
 
 Tests if the count of a parsed array is equal to or greater than the specified number.
 
+Can be applied to:
+
 * String Array Option
 * String Array Argument
 
@@ -51,9 +53,16 @@ TeamOfCanoePolo.parse %w(freddie brian roger john) # => raises an error
 
 Tests if a value is set.
 
+Can be applied to:
+
 * String Option
 * String Argument
 
 ```crystal
-# WIP
+class GoToProm < Optarg::Model
+  string "--dress"
+  string "--partner", required: true  
+end
+
+GoToProm.parse %w(--dress brand-new-tuxedo) # => raises an error
 ```
