@@ -304,7 +304,7 @@ result.args.item # equivalent to result.item
 
 If an accessor's name is used for any methods that are already defined, the accessor won't be defined and the predefined method won't be overridden.
 
-For a model objects (`Optarg::Model`), all the methods of its ancestor classes (`Reference` and `Object`) and the following methods are not overridden:
+For model objects (`Optarg::Model`), all the methods of its ancestor classes (`Reference` and `Object`) and the following methods are not overridden:
 
 * args
 * named_args
