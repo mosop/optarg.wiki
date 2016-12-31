@@ -11,7 +11,7 @@ To model your command-line options and arguments, define model items using the f
 <a name="string"></a>
 ## string
 
-Defines an option as String. 
+Defines an option whose the String type. 
 
 ```crystal
 class Model < Optarg::Model
@@ -24,7 +24,7 @@ Model.parse(%w(-s foo)).s # "foo"
 <a name="bool"></a>
 ## bool
 
-Defines an option as Bool. 
+Defines an option whose the Bool type. 
 
 ```crystal
 class Model < Optarg::Model
@@ -37,7 +37,7 @@ Model.parse(%w(-b)).b? # true
 <a name="array"></a>
 ## array
 
-Defines an option as Array(String). 
+Defines an option whose the Array(String) type. 
 
 ```crystal
 class Model < Optarg::Model
@@ -50,7 +50,7 @@ Model.parse(%w(-a foo -a bar -a baz)).a # ["foo", "bar", "baz"]
 <a name="arg"></a>
 ## arg
 
-Defines an named argument as String. 
+Defines an named argument whose the String type. 
 
 ```crystal
 class Model < Optarg::Model
@@ -63,7 +63,7 @@ Model.parse(%w(foo)).arg # "foo"
 <a name="arg_array"></a>
 ## arg_array
 
-Defines an named argument as Array(String).
+Defines an named argument whose the Array(String) type.
 
 ```crystal
 class Model < Optarg::Model
