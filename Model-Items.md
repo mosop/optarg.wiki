@@ -1,4 +1,4 @@
-A model has model items. A model item is one of the following:
+A model has model items. A model item is one of:
 
 * [Option](#option)
 * [Argument](#argument)
