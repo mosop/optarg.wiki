@@ -23,7 +23,7 @@ An option has one of the following types:
 
 An argument is a single word in a command line and not starting with a minus (`-`) sign.
 
-An argument hass one of the following types:
+An argument has one of the following types:
 
 * String
 * Array(String)
