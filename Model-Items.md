@@ -1,5 +1,3 @@
-[WIP]
-
 A model has model items. A model item is one of the following:
 
 * [Option](#option)
