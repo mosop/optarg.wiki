@@ -34,7 +34,7 @@ EuropeanWallet.parse %w(€10 $50 €100) # => raises an error
 
 ## Minimum Length of Array (min)
 
-Tests if the count of a parsed array is equal to or greater than the specified number.
+Tests if the count of parsed elements of array is equal to or greater than the specified number.
 
 Can be applied to:
 
