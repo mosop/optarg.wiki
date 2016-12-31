@@ -28,8 +28,7 @@ An argument is a single word in a command line and not starting with a minus (`-
 An argument is one of the following types:
 
 * String
-
-Note: Currently, optarg supports only strings.
+* Array(String)
 
 <a name="handler"></a>
 
