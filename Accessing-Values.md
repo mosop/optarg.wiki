@@ -288,7 +288,7 @@ not_set.args.arg? # equivalent to not_set.arg?
 
 A string-array argument value accessor is a method to get an string-array argument's value.
 
-String-array argument value accessors are defined in model objects and option value containers.
+String-array argument value accessors are defined in model objects and argument value containers.
 
 ```crystal
 class Model < Optarg::Model
