@@ -76,6 +76,26 @@ result.args[2] # => "baz"
 result.args.map{|i| "#{i}!"} # => ["foo!", "bar!", "baz!"]
 ```
 
+An argument value container also has a set of Hash objects that contains argument values of a model object.
+
+Every argument value container has 2 hashes that are different types:
+
+* String
+* Array(String)
+
+To access the hashes, use the argument value container's `#[]` method with a target type.
+
+```crystal
+class Model < Optarg::Model
+  arg "arg"
+  arg_array "item"
+end
+
+result = Model.parse(%w(foo bar baz))
+result.options[String] # => {"arg" => "foo"}
+result.options[Array(String)] # => {"item" => ["bar", "baz"]}
+```
+
 <a name="named_argument_value_hash"></a>
 
 ### Named Argument Value Hash
