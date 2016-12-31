@@ -183,7 +183,8 @@ A value accessor is one of the following types:
 * [String Option Value Accessor](#string_option_value_accessor)
 * [Bool Option Value Accessor](#bool_option_value_accessor)
 * [String-Array Option Value Accessor](#string-array_option_value_accessor)
-* [Named Argument Value Accessor](#named_argument_value_accessor)
+* [String Argument Value Accessor](#string_argument_value_accessor)
+* [String-Array Argument Value Accessor](#string-array_argument_value_accessor)
 
 <a name="string_option_value_accessor"></a>
 
@@ -255,15 +256,15 @@ result.a # => ["foo", "bar", "baz"]
 result.options.a # equivalent to result.a
 ```
 
-<a name="named_argument_value_accessor"></a>
+<a name="string_argument_value_accessor"></a>
 
-### Named Argument Value Accessor
+### String Argument Value Accessor
 
-A named argument value accessor is a method to get a named argument's value.
+A string argument value accessor is a method to get a named string argument's value.
 
-For a named argument, a nilable value accessor is also defined. If a value is not set, the nilable value accessor returns nil instead raises an exception. The name of a nilable value accessor has a trailing `?` character.
+For a named string argument, a nilable value accessor is also defined. If a value is not set, the nilable value accessor returns nil instead raises an exception. The name of a nilable value accessor has a trailing `?` character.
 
-Named argument value accessors are defined in model objects and argument value containers.
+String argument value accessors are defined in model objects and argument value containers.
 
 ```crystal
 class Model < Optarg::Model
@@ -279,6 +280,24 @@ not_set.arg # => raises a KeyError
 not_set.arg? # => nil
 not_set.args.arg # equivalent to not_set.arg
 not_set.args.arg? # equivalent to not_set.arg?
+```
+
+<a name="string-array_argument_value_accessor"></a>
+
+### String-Array Argument Value Accessor
+
+A string-array argument value accessor is a method to get an string-array argument's value.
+
+String-array argument value accessors are defined in model objects and option value containers.
+
+```crystal
+class Model < Optarg::Model
+  arg_array "item"
+end
+
+result = Model.parse(%w(foo bar baz))
+result.item # => ["foo", "bar", "baz"]
+result.args.item # equivalent to result.item
 ```
 
 ### Avoiding Overriding Methods
