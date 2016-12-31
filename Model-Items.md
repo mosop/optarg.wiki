@@ -11,7 +11,7 @@ A model has model items. A model item is one of:
 
 An option is a single word or a set of two words in a command line. The first word of an option is starting with a minus (`-`) sign.
 
-An option is one of the following types:
+An option has one of the following types:
 
 * String
 * Bool
@@ -23,7 +23,7 @@ An option is one of the following types:
 
 An argument is a single word in a command line and not starting with a minus (`-`) sign.
 
-An argument is one of the following types:
+An argument hass one of the following types:
 
 * String
 * Array(String)
