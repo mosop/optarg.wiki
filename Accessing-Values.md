@@ -44,7 +44,7 @@ result.s? # nil
 result.b? # false
 ```
 
-If a value has multiple names, multiple accessor is defined.
+If a value has multiple names, multiple accessors are defined.
 
 ```crystal
 class Model < Optarg::Model
