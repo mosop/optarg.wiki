@@ -1,8 +1,13 @@
+* [Accessing Named Values](#accessing_named_values)
+* [Accessing Nameless Arguments](#accessing_nameless_arguments)
+* [Accessing Unparsed Arguments](#accessing_unparsed_arguments)
+
 ## Accessing Named Values
 
 To access named values, use [value accessors](#value_accessors) or [value hashes](#value_hashes).
 
 <a name="value_accessors"></a>
+
 ### Value Accessors
 
 If you define a named value, a corresponding value accessor is automatically defined. 
@@ -111,6 +116,8 @@ result.class # Model
 result[String]["--class"] # "foo"
 ```
 
+<a name="accessing_nameless_arguments"></a>
+
 ## Accessing Nameless Arguments
 
 ```crystal
@@ -122,6 +129,8 @@ result = Model.parse(%w(foo bar baz))
 result.arg # "foo"
 result.nameless_args # ["bar", "baz"]
 ```
+
+<a name="accessing_unparsed_arguments"></a>
 
 ## Accessing Unparsed Arguments
 
