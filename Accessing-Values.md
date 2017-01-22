@@ -56,27 +56,13 @@ result.f? # true
 result.force? # true
 ```
 
-#### Avoiding Overriding Methods
-
-If a value accessor name is already used in the ancestor classes (Optarg::Model, Reference and Object), the accessor won't be defined and the method won't be overriden.
-
-```crystal
-class Model < Optarg::Model
-  string "--class"
-end
-
-result = Model.parse(%w(--class foo))
-result.class # Model
-result.options[String]["--class"] # "foo"
-```
-
 <a name="value_hash_indexers"></a>
 
 ### Value Hashes
 
 A value hash is a Hash object that each model instance creates for storing parsed values.
 
-To access hash objects, use the model instance's [] method with a value class.
+To access the value hashes, call the model instance's `[]` method with a value class.
 
 ```crystal
 class Model < Optarg::Model
@@ -107,4 +93,20 @@ end
 result = Model.parse(%w(--force))
 result[Bool]["-f"] # true
 result[Bool]["--force"] # raises an error
+```
+
+### Avoiding Overriding Methods
+
+If a value accessor name is already used in the ancestor classes (Optarg::Model, Reference and Object), the accessor won't be defined and the method won't be overriden.
+
+In this case, you can still access parsed values by value hashes.
+
+```crystal
+class Model < Optarg::Model
+  string "--class"
+end
+
+result = Model.parse(%w(--class foo))
+result.class # Model
+result[String]["--class"] # "foo"
 ```
