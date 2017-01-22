@@ -8,18 +8,15 @@ To set callbacks, use the `.on_validate` method of the `Parser` class that is au
 class Hello < Optarg::Model
   arg "smiley"
 
-  Parser.on_validate do |parser|
-    parser.invalidate! "That's not a smile." if parser.args.smiley != ":)"
+  Parser.on_validate do |parser, data|
+    parser.invalidate! "That's not a smile." if data.smiley != ":)"
   end
 end
 
 Hello.parse %w(:P) # => raises "That's not a smile."
 ```
 
-A callback is called with a parser object, a `Parser` instance. The object provides the following methods for accessing parsed values:
-
-* `#options` - returns an option value container.
-* `#args` - returns an argument value container.
+A callback is called with a `Optarg::Parser` object and a model instance.
 
 If a value is invalid, call `Parser#invalidate!` with a message. The method raises an `Optarg::ValidationError` exception.
 
