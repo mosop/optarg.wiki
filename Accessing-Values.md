@@ -1,7 +1,8 @@
 ## Accessing Named Values
 
-To access named values, use *value accessors* or *value hash indexers*.
+To access named values, use [value accessors](#value_accessors) or [value hash indexers](#value_hash_indexers).
 
+<a name="value_accessors"></a>
 ### Value Accessors
 
 If you define a named value, a corresponding value accessor is automatically defined. 
@@ -43,7 +44,9 @@ result.s? # nil
 result.b? # false
 ```
 
-### Hash Indexers
+<a name="value_hash_indexers"></a>
+
+### Value Hash Indexers
 
 
 
