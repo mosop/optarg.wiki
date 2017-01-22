@@ -2,6 +2,8 @@
 * [Accessing Nameless Arguments](#accessing_nameless_arguments)
 * [Accessing Unparsed Arguments](#accessing_unparsed_arguments)
 
+<a name="accessing_named_values"></a>
+
 ## Accessing Named Values
 
 To access named values, use [value accessors](#value_accessors) or [value hashes](#value_hashes).
@@ -61,7 +63,7 @@ result.f? # true
 result.force? # true
 ```
 
-<a name="value_hash_indexers"></a>
+<a name="value_hashes"></a>
 
 ### Value Hashes
 
