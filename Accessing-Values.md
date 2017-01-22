@@ -80,21 +80,21 @@ To access the value hashes, call the model instance's `[]` method with a value c
 
 ```crystal
 class Model < Optarg::Model
-  string "-s1"
-  string "-s2"
-  bool "-b1"
-  bool "-b2"
-  array "-a1"
-  array "-a2"
+  string "--s1"
+  string "--s2"
+  bool "--b1"
+  bool "--b2"
+  array "--a1"
+  array "--a2"
   arg "arg1"
   arg "arg2"
   arg_array "args"
 end
 
-result = Model.parse(%w(-s1 a -s2 b -b1 -b2 -a1 c -a1 d -a2 e -a2 f g h i j))
-result[String] # {"-s1" => "a", "-s2" => "b", "arg1" => "g", "arg2" => "h"}
-result[Bool] # {"-b1" => true, "-b2" => true}
-result[Array(String)] # {"-a1" => ["c", "d"], "-a2" => ["e", "f"], "args" => ["i", "j"]}
+result = Model.parse(%w(--s1 a --s2 b --b1 --b2 --a1 c --a1 d --a2 e --a2 f g h i j))
+result[String] # {"--s1" => "a", "--s2" => "b", "arg1" => "g", "arg2" => "h"}
+result[Bool] # {"--b1" => true, "--b2" => true}
+result[Array(String)] # {"--a1" => ["c", "d"], "--a2" => ["e", "f"], "args" => ["i", "j"]}
 ```
 
 If a value has multiple names, only the first name can be used as a hash key.
