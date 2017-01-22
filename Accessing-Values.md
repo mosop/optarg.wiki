@@ -1,6 +1,6 @@
 ## Accessing Named Values
 
-To access named values, use [value accessors](#value_accessors) or [value hash indexers](#value_hash_indexers).
+To access named values, use [value accessors](#value_accessors) or [value hashes](#value_hashes).
 
 <a name="value_accessors"></a>
 ### Value Accessors
@@ -44,10 +44,53 @@ result.s? # nil
 result.b? # false
 ```
 
+If a value has multiple names, multiple accessor is defined.
+
+```crystal
+class Model < Optarg::Model
+  bool %w(-f --force)
+end
+
+result = Model.parse(%w(--force))
+result.f? # true
+result.force? # true
+```
+
 <a name="value_hash_indexers"></a>
 
-### Value Hash Indexers
+### Value Hashes
 
+A value hash is a Hash object that each model instance creates for storing parsed values.
 
+To access hash objects, use the model instance's [] method with a class of value.
 
+```crystal
+class Model < Optarg::Model
+  string "-s1"
+  string "-s2"
+  bool "-b1"
+  bool "-b2"
+  array "-a1"
+  array "-a2"
+  arg "arg1"
+  arg "arg2"
+  arg_array "args"
+end
 
+result = Model.parse(%w(-s1 a -s2 b -b1 -b2 -a1 c -a1 d -a2 e -a2 f g h i j))
+result[String] # {"-s1" => "a", "-s2" => "b", "arg1" => "g", "arg2" => "h"}
+result[Bool] # {"-b1" => true, "-b2" => true}
+result[Array(String)] # {"e" => ["c", "d"], "f" => ["e", "f"], "args" => ["i", "j"]}
+```
+
+If a value has multiple names, only the first name can be used as a hash key.
+
+```crystal
+class Model < Optarg::Model
+  bool %w(-f --force)
+end
+
+result = Model.parse(%w(--force))
+result[Bool]["-f"] # true
+result[Bool]["--force"] # raises an error
+```
