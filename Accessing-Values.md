@@ -58,7 +58,7 @@ result.force? # true
 
 #### Avoiding Overriding Methods
 
-If a value accessor name is already used in ancestor classes (Optarg::Model, Reference and Object), the accessor won't be defined and the method won't be overriden.
+If a value accessor name is already used in the ancestor classes (Optarg::Model, Reference and Object), the accessor won't be defined and the method won't be overriden.
 
 ```crystal
 class Model < Optarg::Model
