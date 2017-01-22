@@ -62,7 +62,7 @@ result.force? # true
 
 A value hash is a Hash object that each model instance creates for storing parsed values.
 
-To access hash objects, use the model instance's [] method with a class of value.
+To access hash objects, use the model instance's [] method with a value class.
 
 ```crystal
 class Model < Optarg::Model
