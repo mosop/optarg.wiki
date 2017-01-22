@@ -56,6 +56,19 @@ result.f? # true
 result.force? # true
 ```
 
+#### Avoiding Overriding Methods
+
+If a value accessor name is already used in ancestor classes (Optarg::Model, Reference and Object), the accessor won't be defined and the method won't be overriden.
+
+class Model < Optarg::Model
+  string "--class"
+end
+
+result = Model.parse(%w(--class foo))
+result.class # Model
+result.options[String]["--class"] # "foo"
+```
+
 <a name="value_hash_indexers"></a>
 
 ### Value Hashes
