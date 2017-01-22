@@ -110,3 +110,37 @@ result = Model.parse(%w(--class foo))
 result.class # Model
 result[String]["--class"] # "foo"
 ```
+
+### Accessing Nameless Arguments
+
+```crystal
+class Model < Optarg::Model
+  arg "arg"
+end
+
+result = Model.parse(%w(foo bar baz))
+result.arg # "foo"
+result.nameless_args # ["bar", "baz"]
+```
+
+### Accessing Unparsed Arguments
+
+```crystal
+class Model < Optarg::Model
+  arg "arg", stop: true
+end
+
+result = Model.parse(%w(foo bar baz))
+result.arg # "foo"
+result.unparsed_args # ["bar", "baz"]
+```
+
+```crystal
+class Model < Optarg::Model
+  terminator "--"
+end
+
+result = Model.parse(%w(foo -- bar baz))
+result.nameless_args # ["foo"]
+result.unparsed_args # ["bar", "baz"]
+```
