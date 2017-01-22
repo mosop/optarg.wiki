@@ -111,7 +111,7 @@ result.class # Model
 result[String]["--class"] # "foo"
 ```
 
-### Accessing Nameless Arguments
+## Accessing Nameless Arguments
 
 ```crystal
 class Model < Optarg::Model
@@ -123,7 +123,7 @@ result.arg # "foo"
 result.nameless_args # ["bar", "baz"]
 ```
 
-### Accessing Unparsed Arguments
+## Accessing Unparsed Arguments
 
 ```crystal
 class Model < Optarg::Model
