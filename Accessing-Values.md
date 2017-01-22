@@ -37,18 +37,25 @@ result.args # ["blah", "boop"]
 
 If a value type is Bool and the value is undefined, the corresponding value accessor returns false.
 
+```crystal
+class Model < Optarg::Model
+  bool "-b"
+end
+
+result = Model.parse(%w())
+result.b? # false
+```
+
 If a value type is String, a nilable accessor is also defined. The nilable accessor returns nil if the value is undefined.
 
 ```crystal
 class Model < Optarg::Model
   string "-s"
-  bool "-b"
 end
 
 result = Model.parse(%w())
 result.s # raises an error
 result.s? # nil
-result.b? # false
 ```
 
 If a value has multiple names, multiple accessors are defined.
