@@ -60,6 +60,7 @@ result.force? # true
 
 If a value accessor name is already used in ancestor classes (Optarg::Model, Reference and Object), the accessor won't be defined and the method won't be overriden.
 
+```crystal
 class Model < Optarg::Model
   string "--class"
 end
